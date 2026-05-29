@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"log"
 	"net/http"
-	"new_crud/internal/handlers"
-	"new_crud/internal/middleware"
-	"new_crud/internal/storage"
+	"shop_api/internal/handlers"
+	"shop_api/internal/middleware"
+	"shop_api/internal/storage"
 
 	"os"
 
@@ -59,9 +59,9 @@ func main() {
 
 	}))
 
-	log.Println("Server starting on :8080")
+	log.Println("Server starting on :8081")
 
-	err = http.ListenAndServe(":8080", nil)
+	err = http.ListenAndServe(":8081", nil)
 
 	if err != nil {
 		log.Fatal(err)

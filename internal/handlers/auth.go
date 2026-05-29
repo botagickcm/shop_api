@@ -4,9 +4,9 @@ import (
 	"encoding/json"
 	"fmt"
 	"net/http"
-	"new_crud/internal/auth"
-	"new_crud/internal/models"
-	"new_crud/internal/storage"
+	"shop_api/internal/auth"
+	"shop_api/internal/models"
+	"shop_api/internal/storage"
 	"time"
 
 	"golang.org/x/crypto/bcrypt"
