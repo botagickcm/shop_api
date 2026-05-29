@@ -12,8 +12,8 @@ updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 
 );
 
-CREATE TABLE IF NOT EXISTS items (
-    id VARCHAR(50) PRIMARY KEY,
-    name VARCHAR(50) NOT NULL,
-    price DECIMAL(10,2) NOT NULL
+create table if not exists items (
+    id varchar(50) PRIMARY KEY,
+    name varchar(50) NOT NULL,
+    price decimal(10,2) NOT NULL
 );
