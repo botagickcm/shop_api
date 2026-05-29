@@ -150,7 +150,7 @@ func (s *PostgresStorage) GetAllWithFilters(params models.ItemQueryParams) ([]mo
 			query += fmt.Sprintf(" Order by %s %s", params.Sort, order)
 
 		} else {
-			query += fmt.Sprintf(" Order by id ASC ")
+			query += fmt.Sprint(" Order by id ASC ")
 
 		}
 	}

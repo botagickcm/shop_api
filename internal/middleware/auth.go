@@ -3,7 +3,7 @@ package middleware
 import (
 	"context"
 	"net/http"
-	"new_crud/internal/auth"
+	"shop_api/internal/auth"
 	"strings"
 )
 
